@@ -1,0 +1,33 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.principal {
+    width: 50%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    background-color: rgb(128, 128, 128);
+}
+
+body{
+    background-color: rgb(32, 32, 32);
+}
+
+input{
+    width: 30%;
+}
+
+button{
+    width: 30%;
+    background-color: rgb(51, 184, 250);
+    color: white;
+}
+
+select{
+    width: 30%;
+}
